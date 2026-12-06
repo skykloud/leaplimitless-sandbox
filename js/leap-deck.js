@@ -1,5 +1,5 @@
 /**
- * Leap Limitless - Life Changers Coaching Card Deck
+ * Leap Limitless - Leap Deck Coaching Card Deck
  * 75 Unique Coaching Prompts for Reflection, Insight, and Aligned Action
  */
 
@@ -200,7 +200,7 @@
   function copyPromptToClipboard() {
     if (currentIndex === null) return;
     const c = cards[currentIndex];
-    const textToCopy = `LEAP LIMITLESS - LIFE CHANGERS PROMPT\nQuality: ${c.word}\nQuestion: ${c.question}\nAffirmation: ${c.affirmation}\nhttps://leaplimitless.com/lc/`;
+    const textToCopy = `LEAP LIMITLESS - LEAP DECK PROMPT\nQuality: ${c.word}\nQuestion: ${c.question}\nAffirmation: ${c.affirmation}\nhttps://leaplimitless.com/ld/`;
 
     navigator.clipboard.writeText(textToCopy).then(() => {
       const originalText = copyBtn.innerHTML;
