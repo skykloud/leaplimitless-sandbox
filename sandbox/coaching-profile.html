@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="bingbot" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="referrer" content="no-referrer">
+  <title>Gagan Sharma | One-Page Coaching Profile | Leap Limitless</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --emerald-deep: #0A1612;
+      --emerald-primary: #0F291E;
+      --gold: #C59B63;
+      --gold-dark: #9E7640;
+      --gold-light: #F7EEDB;
+      --gold-border: #E2CCA8;
+      --ivory: #FAF8F3;
+      --text-dark: #141C18;
+      --text-muted: #4A5550;
+      --border-subtle: #E6E1D6;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #E5E2DC;
+      color: var(--text-dark);
+      line-height: 1.38;
+      -webkit-font-smoothing: antialiased;
+      padding: 1.5rem 1rem 2.5rem;
+    }
+
+    /* Action Bar (Hidden in Print) */
+    .action-bar {
+      max-width: 8.5in;
+      margin: 0 auto 1rem;
+      background: var(--emerald-deep);
+      color: #fff;
+      padding: 0.65rem 1.15rem;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      box-shadow: 0 8px 24px rgba(10, 22, 18, 0.18);
+      border: 1px solid rgba(197, 155, 99, 0.35);
+    }
+
+    .action-bar-left {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.82rem;
+      color: #D7E0DC;
+    }
+
+    .action-bar-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .action-btn {
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.45rem 0.85rem;
+      border-radius: 6px;
+      cursor: pointer;
+      border: 1px solid transparent;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: all 0.2s ease;
+    }
+
+    .action-btn-gold {
+      background: var(--gold);
+      color: var(--emerald-deep);
+    }
+
+    .action-btn-gold:hover {
+      background: #d3ab74;
+    }
+
+    .action-btn-outline {
+      background: transparent;
+      color: #fff;
+      border-color: rgba(197, 155, 99, 0.5);
+    }
+
+    .action-btn-outline:hover,
+    .action-btn-outline.active {
+      background: rgba(197, 155, 99, 0.2);
+      border-color: var(--gold);
+    }
+
+    /* One-Page Sheet (US Letter 8.5in wide, visible in full, fits inside 11in tall) */
+    .page-sheet {
+      width: 8.5in;
+      min-height: 10.6in;
+      margin: 0 auto;
+      background: #FFFFFF;
+      box-shadow: 0 16px 48px rgba(10, 22, 18, 0.18);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    /* Editable highlight state */
+    .page-sheet[contenteditable="true"] {
+      outline: 2px dashed var(--gold);
+      outline-offset: -4px;
+    }
+
+    /* Top Header Banner */
+    .profile-header {
+      background: linear-gradient(135deg, var(--emerald-deep) 0%, var(--emerald-primary) 100%);
+      color: #FFFFFF;
+      padding: 0.26in 0.42in 0.22in;
+      border-bottom: 3px solid var(--gold);
+      display: grid;
+      grid-template-columns: 0.98in 1fr auto;
+      gap: 0.2in;
+      align-items: center;
+    }
+
+    .portrait-wrap {
+      width: 0.98in;
+      height: 1.08in;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 2px solid var(--gold);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+      flex-shrink: 0;
+    }
+
+    .portrait-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 18%;
+      display: block;
+    }
+
+    .header-main {
+      display: flex;
+      flex-direction: column;
+      gap: 0.025in;
+    }
+
+    .eyebrow {
+      font-size: 7pt;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .coach-name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 21.5pt;
+      font-weight: 700;
+      line-height: 1.02;
+      color: #FFFFFF;
+    }
+
+    .coach-title {
+      font-size: 9.5pt;
+      font-size: 9.2pt;
+      font-weight: 600;
+      color: #E8DFCE;
+    }
+
+    .coach-credentials-edu {
+      font-size: 8pt;
+      font-weight: 600;
+      color: #D7E2DC;
+      letter-spacing: 0.01em;
+    }
+
+    .coach-credentials-edu strong {
+      color: var(--gold);
+    }
+
+    .coach-tagline {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 10pt;
+      font-size: 9.8pt;
+      color: var(--gold);
+    }
+
+    .contact-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.1in;
+      margin-top: 0.05in;
+      padding-top: 0.05in;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      font-size: 7.4pt;
+      color: #D0DBD6;
+    }
+
+    .contact-strip strong {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .header-badges {
+      width: 1.06in;
+      min-height: 1.08in;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.055in;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(197, 155, 99, 0.45);
+      padding: 0.07in 0.08in;
+      border-radius: 8px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .header-badges img.icf-badge {
+      width: 0.62in;
+      height: 0.62in;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .header-badges .badge-caption {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      font-size: 6.4pt;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--gold);
+      font-weight: 700;
+      line-height: 1.15;
+      text-align: center;
+      text-decoration: none !important;
+      width: 100%;
+    }
+
+    .header-badges .badge-caption span {
+      display: block;
+      white-space: nowrap;
+      text-decoration: none !important;
+    }
+
+    /* Main Content Body */
+    .profile-body {
+      padding: 0.18in 0.42in 0.16in;
+      padding: 0.14in 0.42in 0.12in;
+      display: flex;
+      flex-direction: column;
+      gap: 0.14in;
+      gap: 0.11in;
+      flex-grow: 1;
+    }
+
+    /* Section Styling */
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 0.08in;
+      margin-bottom: 0.06in;
+      margin-bottom: 0.045in;
+    }
+
+    .section-label h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 12pt;
+      font-weight: 700;
+      color: var(--emerald-primary);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      white-space: nowrap;
+    }
+
+    .section-label .rule {
+      height: 1px;
+      background: var(--gold-border);
+      flex-grow: 1;
+    }
+
+    /* Summary Box */
+    .summary-box {
+      background: var(--ivory);
+      border-left: 3px solid var(--gold);
+      padding: 0.09in 0.14in;
+      border-radius: 0 5px 5px 0;
+    }
+
+    .summary-box p {
+      font-size: 8.3pt;
+      color: var(--text-dark);
+      line-height: 1.42;
+    }
+
+    /* 6 Coaching Practice Areas Grid */
+    .areas-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.08in;
+    }
+
+    .area-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-subtle);
+      border-top: 2px solid var(--gold);
+      border-radius: 5px;
+      padding: 0.075in 0.095in;
+    }
+
+    .area-card h3 {
+      font-size: 8.1pt;
+      font-weight: 700;
+      color: var(--emerald-primary);
+      margin-bottom: 0.02in;
+    }
+
+    .area-card p {
+      font-size: 7.35pt;
+      color: var(--text-muted);
+      line-height: 1.33;
+    }
+
+    /* Two-Column Middle: Approach + Philosophy */
+    .two-col-methodology {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 0.14in;
+    }
+
+    .step-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.06in;
+    }
+
+    .step-item {
+      display: flex;
+      gap: 0.08in;
+      align-items: flex-start;
+      background: var(--ivory);
+      padding: 0.065in 0.09in;
+      border-radius: 5px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .step-num {
+      width: 0.2in;
+      height: 0.2in;
+      border-radius: 50%;
+      background: var(--emerald-primary);
+      color: var(--gold);
+      font-size: 7.4pt;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .step-item h4 {
+      font-size: 7.9pt;
+      font-weight: 700;
+      color: var(--emerald-primary);
+      margin-bottom: 1px;
+    }
+
+    .step-item p {
+      font-size: 7.3pt;
+      color: var(--text-muted);
+      line-height: 1.32;
+    }
+
+    .philosophy-box {
+      background: var(--emerald-primary);
+      color: #FFFFFF;
+      border-radius: 5px;
+      padding: 0.09in 0.11in;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid var(--gold);
+    }
+
+    .philosophy-box h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 11pt;
+      color: var(--gold);
+      margin-bottom: 0.04in;
+      letter-spacing: 0.02em;
+    }
+
+    .philosophy-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.045in;
+    }
+
+    .philosophy-list li {
+      font-size: 7.25pt;
+      color: #E2EBE6;
+      line-height: 1.32;
+      padding-left: 0.11in;
+      position: relative;
+    }
+
+    .philosophy-list li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-size: 6.5pt;
+    }
+
+    .philosophy-list strong {
+      color: #FFFFFF;
+    }
+
+    .formats-bar {
+      margin-top: 0.05in;
+      padding-top: 0.05in;
+      border-top: 1px solid rgba(197, 155, 99, 0.3);
+      font-size: 6.9pt;
+      color: var(--gold-light);
+      line-height: 1.3;
+    }
+
+    .formats-bar strong {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    /* Compact Corporate Experience & Education Section */
+    /* Compact Corporate Experience Section */
+    .background-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.14in;
+      background: var(--ivory);
+      border: 1px solid var(--gold-border);
+      border-radius: 5px;
+      padding: 0.085in 0.12in;
+      padding: 0.075in 0.11in;
+    }
+
+    .bg-col h3 {
+      font-size: 7.9pt;
+      font-size: 7.8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--emerald-primary);
+      margin-bottom: 0.03in;
+      margin-bottom: 0.025in;
+    }
+
+    .bg-col p,
+    .bg-col li {
+      font-size: 7.25pt;
+      font-size: 7.2pt;
+      color: var(--text-muted);
+      line-height: 1.34;
+      line-height: 1.32;
+    }
+
+    .bg-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.03in;
+      gap: 0.025in;
+    }
+
+    .bg-col ul li {
+      padding-left: 0.09in;
+      position: relative;
+    }
+
+    .bg-col ul li::before {
+      content: "•";
+      color: var(--gold-dark);
+      font-weight: bold;
+      position: absolute;
+      left: 0;
+    }
+
+    .bg-col strong {
+      color: var(--text-dark);
+    }
+
+    /* 4-Card QR Code Strip */
+    .qr-connect-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.08in;
+    }
+
+    .qr-connect-card {
+      background: #FFFFFF;
+      border: 1px solid var(--gold-border);
+      border-top: 2px solid var(--emerald-primary);
+      border-radius: 5px;
+      padding: 0.055in 0.07in;
+      display: flex;
+      align-items: center;
+      gap: 0.065in;
+    }
+
+    .qr-mini-box {
+      width: 0.52in;
+      height: 0.52in;
+      flex-shrink: 0;
+      background: #FFFFFF;
+      border: 1px solid var(--gold);
+      border-radius: 4px;
+      padding: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .qr-mini-box svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .qr-connect-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      min-width: 0;
+    }
+
+    .qr-connect-title {
+      font-size: 7.3pt;
+      font-weight: 700;
+      color: var(--emerald-primary);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      line-height: 1.15;
+    }
+
+    .qr-connect-sub {
+      font-size: 6.6pt;
+      color: var(--text-muted);
+      line-height: 1.2;
+    }
+
+    .qr-connect-url {
+      font-size: 6.3pt;
+      font-weight: 600;
+      color: var(--gold-dark);
+      line-height: 1.15;
+    }
+
+    /* Footer Strip */
+    .profile-footer {
+      background: var(--emerald-deep);
+      color: #C9D3CE;
+      padding: 0.085in 0.42in;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 7.2pt;
+      border-top: 2px solid var(--gold);
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.07in;
+    }
+
+    .footer-brand img {
+      width: 0.2in;
+      height: 0.2in;
+    }
+
+    .footer-brand strong {
+      color: #FFFFFF;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 7.3pt;
+    }
+
+    .footer-cta {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    /* Print Media Query */
+    @media print {
+      @page {
+        size: letter portrait;
+        margin: 0;
+      }
+
+      body {
+        background: #FFFFFF;
+        padding: 0;
+        margin: 0;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .action-bar {
+        display: none !important;
+      }
+
+      .page-sheet {
+        box-shadow: none;
+        width: 8.5in;
+        min-height: 11in;
+        max-height: 11in;
+        margin: 0;
+        outline: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Top Controls (Hidden when printing/saving to PDF) -->
+  <div class="action-bar">
+    <div class="action-bar-left">
+      <span>📄 <strong>One-Page Coaching Profile</strong> (Auto-saves your inline edits in browser)</span>
+    </div>
+    <div class="action-bar-actions">
+      <button id="toggleEditBtn" class="action-btn action-btn-outline" onclick="toggleEditable()">
+        ✏️ Edit Text Inline
+      </button>
+      <button class="action-btn action-btn-outline" onclick="resetProfile()" title="Restore default profile text">
+        🔄 Reset
+      </button>
+      <button class="action-btn action-btn-gold" onclick="window.print()">
+        🖨️ Print / Save as 1-Page PDF
+      </button>
+    </div>
+  </div>
+
+  <!-- Single Page Sheet -->
+  <article id="profileSheet" class="page-sheet" spellcheck="false">
+
+    <!-- HEADER -->
+    <header class="profile-header">
+      <div class="portrait-wrap">
+        <img src="assets/images/about_gagan_portrait.jpg" alt="Gagan Sharma, ICF Certified Coach">
+      </div>
+
+      <div class="header-main">
+        <span class="eyebrow" style="display:inline-flex;align-items:center;gap:0.06in;">
+          <img src="assets/images/logo.svg?v=2" alt="Leap Limitless Logo" style="width:0.22in;height:0.22in;border-radius:4px;border:1px solid rgba(197,155,99,0.5);">
+          Leap Limitless &bull; Coaching Profile
+        </span>
+        <h1 class="coach-name">Gagan Sharma</h1>
+        <div class="coach-title">ICF Certified Life, Career &amp; Leadership Coach (ACC) &bull; Grow More Coach &bull;
+          Founder, Leap Limitless</div>
+        <div class="coach-credentials-edu"><strong>Education:</strong> B.E. (Electronics) &amp; M.B.A. (Systems)</div>
+        <div class="coach-tagline">"Live, Grow &amp; Lead Without Limits in Life &amp; Career."</div>
+
+        <div class="contact-strip">
+          <span><strong>Web:</strong> leaplimitless.com</span>
+          <span>&bull;</span>
+          <span><strong>Email:</strong> coach@leaplimitless.com</span>
+          <span>&bull;</span>
+          <span><strong>Phone:</strong> +1.412.634.0208</span>
+          <span>&bull;</span>
+          <span><strong>LinkedIn:</strong> linkedin.com/in/gaganonline</span>
+        </div>
+      </div>
+
+      <div class="header-badges">
+        <img src="assets/images/icf_acc_badge.png" alt="ICF Certified Coach Badge" class="icf-badge">
+        <div class="badge-caption">
+          <span>ICF Certified</span>
+          <span>Credly Verified</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <div class="profile-body">
+
+      <!-- 1. COACHING OVERVIEW (Concise, no duplication) -->
+      <section>
+        <div class="section-label">
+          <h2>Coaching Profile</h2>
+          <div class="rule"></div>
+        </div>
+        <div class="summary-box">
+          <p>
+            <strong>Gagan Sharma</strong> is an <strong>ICF Certified Coach</strong> who partners 1:1 with individuals
+            across every stage of life and work to close the gap between where they are and where they want to be.
+            Believing that most plateaus stem from a <em>clarity, mindset, and guidance</em> gap rather than a
+            capability gap, Gagan combines evidence-based coaching frameworks with two decades of real-world mentorship
+            to help clients build self-confidence, navigate pivotal life and career transitions, and achieve lasting
+            fulfillment.
+          </p>
+        </div>
+      </section>
+
+      <!-- 2. SIX CORE COACHING DOMAINS -->
+      <section>
+        <div class="section-label">
+          <h2>Core Coaching Specializations</h2>
+          <div class="rule"></div>
+        </div>
+        <div class="areas-grid">
+          <div class="area-card">
+            <h3>1. Personal Growth &amp; Life Transitions</h3>
+            <p>Overcoming burnout and self-doubt, building confidence, setting healthy boundaries, and finding clarity
+              across major personal chapters.</p>
+          </div>
+          <div class="area-card">
+            <h3>2. Students &amp; Young Professionals</h3>
+            <p>Guiding the campus-to-corporate transition, early career direction, interview readiness, overcoming
+              imposter syndrome, and core habits.</p>
+          </div>
+          <div class="area-card">
+            <h3>3. Career Growth &amp; Acceleration</h3>
+            <p>Breaking promotion ceilings, strategic career mapping, role transitions, executive presence, stakeholder
+              influence, and compensation negotiation.</p>
+          </div>
+          <div class="area-card">
+            <h3>4. Mid-Life Pivots &amp; Reinvention</h3>
+            <p>Navigating mid-life crossroads, industry pivots, returning after a break, or redefining identity and
+              purpose for a fulfilling next chapter.</p>
+          </div>
+          <div class="area-card">
+            <h3>5. Immigrant Professionals</h3>
+            <p>Decoding unwritten corporate rules, mastering authentic self-advocacy, overcoming cultural barriers, and
+              leading with confidence in the U.S.</p>
+          </div>
+          <div class="area-card">
+            <h3>6. Leadership, Teams &amp; Business</h3>
+            <p>Stepping into senior leadership, resolving workplace dynamics, facilitating team alignment, and launching
+              independent ventures.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. COACHING METHODOLOGY & PHILOSOPHY -->
+      <section>
+        <div class="section-label">
+          <h2>Coaching Approach &amp; Philosophy</h2>
+          <div class="rule"></div>
+        </div>
+        <div class="two-col-methodology">
+          <!-- Left: 3-Step Method -->
+          <div class="step-list">
+            <div class="step-item">
+              <div class="step-num">1</div>
+              <div>
+                <h4>Diagnose &amp; Clarify</h4>
+                <p>Deep discovery to uncover blind spots, mindset blocks, and core leverage points, defining what
+                  success and balance truly mean for you.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-num">2</div>
+              <div>
+                <h4>Strategize &amp; Plan</h4>
+                <p>Co-creating a practical roadmap with clear milestones, decision frameworks, and tailored strategies
+                  aligned with your life stage and values.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-num">3</div>
+              <div>
+                <h4>Execute &amp; Grow</h4>
+                <p>Ongoing 1:1 partnership with real-time guidance, high-stakes conversation prep, course correction,
+                  and forward accountability.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Philosophy & Formats -->
+          <div class="philosophy-box">
+            <div>
+              <h3>Guiding Principles</h3>
+              <ul class="philosophy-list">
+                <li><strong>Whole-Person Context:</strong> Tailored to your life stage, family priorities, and values
+                  rather than rigid, generic templates.</li>
+                <li><strong>Pragmatic Action Over Theory:</strong> Forward-looking coaching that turns reflection into
+                  habits, boundaries, and breakthroughs.</li>
+                <li><strong>Confidential Sounding Board:</strong> A 100% confidential space bound by the ICF Code of
+                  Ethics to test high-stakes decisions.</li>
+                <li><strong>Community Impact:</strong> Offers quarterly Pro Bono 1:1 Fellowships and special partner
+                  rates for registered nonprofits.</li>
+              </ul>
+            </div>
+            <div class="formats-bar">
+              <strong>Formats:</strong> 1:1 Private Coaching &bull; 90-Day Intensives &bull; VIP Half-Day Strategy
+              &bull; Corporate &amp; Team Advisory &bull; Pro Bono &amp; Nonprofits
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. CORPORATE WORK EXPERIENCE, CREDENTIALS & EDUCATION -->
+      <section>
+        <div class="section-label">
+          <h2>Corporate Work Experience, Credentials &amp; Education</h2>
+          <div class="rule"></div>
+        </div>
+        <div class="background-grid">
+          <div class="bg-col">
+            <h3>Fortune 500 &amp; Global Leadership (20+ Years in the USA)</h3>
+            <ul>
+              <li><strong>Fortune 500 Leadership:</strong> Over two decades leading cross-functional global teams,
+                complex organizational transformations, and P&amp;L delivery across technology, operations, healthcare,
+                finance, and manufacturing.</li>
+              <li><strong>Executive Mentorship:</strong> Extensive insider experience hiring, developing, coaching, and
+                promoting talent from entry-level analysts to senior directors and executives.</li>
+            </ul>
+          </div>
+          <div class="bg-col">
+            <h3>Credentials, Proprietary Tools &amp; Education</h3>
+            <ul>
+              <li><strong>ICF Certified Coach (ACC):</strong> International Coaching Federation credentialed (Credly
+                Verified).</li>
+              <li><strong>Proprietary Tools:</strong> Creator of the <em>Leap Deck</em> &amp;
+                <em>Leadership Diagnostic</em>.
+              </li>
+              <li><strong>Education:</strong> B.E. (Electronics) &amp; M.B.A. (Systems), plus Executive Leadership.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. QUICK-SCAN QR CODES (Discovery Call, Save Contact, Website, Pro Bono) -->
+      <section>
+        <div class="section-label">
+          <h2>Quick Connect &amp; Booking (Scan With Phone Camera)</h2>
+          <div class="rule"></div>
+        </div>
+        <div class="qr-connect-grid">
+          <!-- QR 1: Discovery Call -->
+          <div class="qr-connect-card">
+            <div class="qr-mini-box">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" shape-rendering="crispEdges">
+                <path fill="#ffffff" d="M0 0h37v37H0z" />
+                <path stroke="#0A1612"
+                  d="M4 4.5h7m1 0h1m3 0h1m1 0h5m3 0h7M4 5.5h1m5 0h1m3 0h2m1 0h2m2 0h1m4 0h1m5 0h1M4 6.5h1m1 0h3m1 0h1m1 0h3m1 0h1m1 0h2m1 0h1m4 0h1m1 0h3m1 0h1M4 7.5h1m1 0h3m1 0h1m2 0h2m1 0h1m1 0h2m1 0h3m2 0h1m1 0h3m1 0h1M4 8.5h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h2m3 0h1m1 0h1m1 0h1m1 0h3m1 0h1M4 9.5h1m5 0h1m1 0h2m1 0h1m4 0h3m1 0h1m1 0h1m5 0h1M4 10.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M14 11.5h1m3 0h1m1 0h1m1 0h2M4 12.5h1m1 0h1m3 0h2m1 0h6m1 0h1m2 0h1m3 0h1m2 0h1m1 0h1M6 13.5h3m2 0h3m3 0h5m1 0h2m1 0h2m3 0h2M4 14.5h5m1 0h1m4 0h2m2 0h3m1 0h1m3 0h4m1 0h1M7 15.5h1m4 0h2m1 0h3m2 0h1m1 0h2m5 0h1M5 16.5h1m1 0h1m2 0h3m2 0h3m1 0h1m2 0h2m2 0h1m5 0h1M4 17.5h2m2 0h1m3 0h3m4 0h3m1 0h2m1 0h2m3 0h2M4 18.5h1m1 0h6m1 0h2m1 0h5m2 0h1m1 0h1m2 0h1m3 0h1M4 19.5h2m3 0h1m1 0h1m2 0h2m2 0h1m3 0h1m1 0h2M7 20.5h1m1 0h3m3 0h4m1 0h1m2 0h2m1 0h2m4 0h1M6 21.5h3m2 0h2m1 0h7m2 0h2m1 0h2m2 0h3M4 22.5h2m4 0h7m2 0h6m3 0h2m2 0h1M7 23.5h2m4 0h2m1 0h2m1 0h2m1 0h1m1 0h2m1 0h1M4 24.5h3m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m2 0h1m3 0h6m1 0h1M12 25.5h5m2 0h1m2 0h1m1 0h1m3 0h3m1 0h1M4 26.5h7m1 0h8m1 0h2m1 0h1m1 0h1m1 0h1m3 0h1M4 27.5h1m5 0h1m2 0h1m1 0h2m1 0h1m4 0h2m3 0h1M4 28.5h1m1 0h3m1 0h1m4 0h4m4 0h7m2 0h1M4 29.5h1m1 0h3m1 0h1m3 0h1m1 0h1m1 0h3m1 0h1m2 0h1m2 0h3m1 0h1M4 30.5h1m1 0h3m1 0h1m1 0h4m1 0h1m1 0h4m1 0h2m2 0h1m2 0h2M4 31.5h1m5 0h1m2 0h2m1 0h1m1 0h1m1 0h1m2 0h2m1 0h1m2 0h1M4 32.5h7m1 0h1m4 0h2m1 0h1m3 0h1m1 0h1m2 0h1m2 0h1" />
+              </svg>
+            </div>
+            <div class="qr-connect-meta">
+              <div class="qr-connect-title">Book Discovery Call</div>
+              <div class="qr-connect-sub">30-Min Consultation</div>
+              <div class="qr-connect-url">leaplimitless.com/apply</div>
+            </div>
+          </div>
+
+          <!-- QR 2: Add Contact to Phone (vCard) -->
+          <div class="qr-connect-card">
+            <div class="qr-mini-box">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 67 67" width="100%" height="100%" shape-rendering="crispEdges">
+                <path fill="#ffffff" d="M0 0h67v67H0z" />
+                <path stroke="#0A1612"
+                  d="M5 5.5h7m3 0h1m4 0h2m1 0h1m1 0h2m1 0h1m1 0h1m5 0h2m1 0h1m3 0h1m1 0h2m3 0h3m2 0h7M5 6.5h1m5 0h1m2 0h3m2 0h2m1 0h3m1 0h2m1 0h1m4 0h1m4 0h3m1 0h4m1 0h1m3 0h1m2 0h1m5 0h1M5 7.5h1m1 0h3m1 0h1m1 0h1m1 0h1m3 0h3m1 0h1m3 0h1m1 0h2m3 0h3m1 0h1m1 0h2m3 0h1m1 0h3m1 0h2m2 0h1m1 0h3m1 0h1M5 8.5h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h2m1 0h2m2 0h1m2 0h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h2m2 0h1m8 0h1m2 0h1m1 0h3m1 0h1M5 9.5h1m1 0h3m1 0h1m1 0h1m3 0h3m1 0h1m2 0h4m1 0h7m2 0h1m3 0h2m1 0h1m1 0h2m1 0h1m1 0h1m2 0h1m1 0h3m1 0h1M5 10.5h1m5 0h1m1 0h3m4 0h4m1 0h1m1 0h1m1 0h1m1 0h1m3 0h1m2 0h4m1 0h3m1 0h2m2 0h1m3 0h1m5 0h1M5 11.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M13 12.5h1m4 0h1m2 0h2m1 0h1m1 0h4m1 0h1m3 0h1m1 0h2m1 0h1m1 0h1m1 0h2M5 13.5h1m1 0h5m4 0h1m2 0h7m1 0h1m2 0h7m2 0h1m1 0h1m1 0h2m6 0h1m3 0h5M9 14.5h2m2 0h1m1 0h1m1 0h4m2 0h4m4 0h3m1 0h4m1 0h2m3 0h1m1 0h4m2 0h1m2 0h4m1 0h1M8 15.5h1m2 0h3m1 0h1m1 0h1m3 0h2m3 0h1m2 0h3m2 0h1m2 0h1m2 0h3m4 0h1m1 0h1m1 0h1m1 0h4m2 0h1m1 0h1M5 16.5h1m1 0h1m1 0h2m1 0h3m1 0h1m2 0h5m5 0h1m1 0h1m1 0h3m4 0h1m1 0h1m6 0h1m2 0h2m5 0h3M8 17.5h1m2 0h1m2 0h3m5 0h1m2 0h2m1 0h3m2 0h1m1 0h2m1 0h4m1 0h1m2 0h1m1 0h1m1 0h2m1 0h6M7 18.5h1m1 0h1m3 0h3m1 0h1m2 0h2m3 0h1m3 0h1m1 0h1m1 0h4m1 0h5m1 0h2m3 0h2m1 0h2m1 0h3m1 0h3M6 19.5h2m1 0h1m1 0h1m1 0h2m1 0h2m2 0h2m1 0h2m1 0h5m1 0h5m1 0h1m3 0h1m4 0h1m1 0h1m5 0h1m2 0h1m1 0h2M5 20.5h1m2 0h3m1 0h4m1 0h1m4 0h1m6 0h5m2 0h2m5 0h1m1 0h4m1 0h1m1 0h4m2 0h4M6 21.5h2m3 0h5m1 0h1m2 0h3m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m3 0h7m2 0h2m1 0h2m1 0h1m1 0h2m1 0h1m1 0h1M5 22.5h1m1 0h1m1 0h2m1 0h2m3 0h1m1 0h4m5 0h3m2 0h8m4 0h1m3 0h2m3 0h1m1 0h2m3 0h1M5 23.5h1m1 0h1m3 0h1m4 0h1m1 0h2m5 0h2m1 0h1m2 0h2m2 0h2m4 0h1m2 0h1m1 0h3m1 0h1m3 0h2m5 0h1M7 24.5h1m4 0h1m1 0h6m1 0h1m1 0h1m1 0h1m4 0h3m1 0h3m3 0h1m3 0h1m1 0h2m1 0h2m1 0h3m2 0h1m3 0h1M6 25.5h3m2 0h1m2 0h2m2 0h1m2 0h3m2 0h1m2 0h1m1 0h1m2 0h2m2 0h2m1 0h3m2 0h2m1 0h2m2 0h1m1 0h1m1 0h3M5 26.5h1m1 0h1m1 0h1m5 0h4m2 0h4m1 0h2m1 0h2m4 0h1m1 0h2m2 0h2m2 0h1m1 0h1m2 0h1m2 0h7m1 0h1M8 27.5h1m2 0h8m2 0h1m1 0h1m1 0h3m6 0h3m3 0h2m1 0h3m4 0h1m2 0h1m1 0h7M5 28.5h5m2 0h3m2 0h2m1 0h2m1 0h1m2 0h2m1 0h3m2 0h2m2 0h4m5 0h1m1 0h2m2 0h2m1 0h1m1 0h3M5 29.5h2m4 0h3m2 0h3m1 0h1m1 0h1m4 0h3m2 0h2m1 0h1m3 0h1m2 0h3m7 0h2m1 0h1m2 0h1m2 0h1M5 30.5h3m1 0h2m2 0h1m1 0h1m1 0h1m1 0h1m1 0h3m2 0h1m3 0h1m1 0h1m1 0h3m1 0h1m6 0h4m5 0h1m2 0h3M5 31.5h1m3 0h6m3 0h1m1 0h3m6 0h1m1 0h5m2 0h1m1 0h2m2 0h1m3 0h1m2 0h7m1 0h1M5 32.5h1m1 0h3m3 0h3m5 0h3m1 0h2m1 0h4m3 0h1m2 0h2m2 0h1m6 0h2m1 0h2m3 0h3m1 0h1M7 33.5h3m1 0h1m1 0h1m4 0h2m2 0h2m1 0h4m2 0h1m1 0h1m1 0h2m2 0h1m2 0h3m5 0h1m2 0h1m1 0h1m1 0h2M9 34.5h1m3 0h1m1 0h2m1 0h1m4 0h2m2 0h1m3 0h1m3 0h3m2 0h1m3 0h8m1 0h1m3 0h3m1 0h1M5 35.5h2m1 0h6m3 0h8m3 0h1m2 0h5m3 0h1m1 0h1m5 0h1m2 0h2m1 0h5m2 0h2M6 36.5h1m8 0h1m5 0h2m3 0h1m2 0h2m3 0h1m2 0h1m2 0h3m1 0h1m2 0h1m1 0h1m3 0h1m1 0h2m1 0h2M5 37.5h1m1 0h3m1 0h1m2 0h2m2 0h7m1 0h1m2 0h2m2 0h1m1 0h1m1 0h3m3 0h1m1 0h2m4 0h4m2 0h4M5 38.5h2m1 0h3m1 0h2m1 0h1m1 0h1m4 0h1m2 0h1m2 0h1m1 0h2m3 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h2m3 0h1m1 0h3m2 0h1M6 39.5h2m3 0h5m3 0h2m3 0h1m7 0h2m8 0h1m7 0h2m4 0h1m3 0h1M6 40.5h2m1 0h2m2 0h1m3 0h1m1 0h2m1 0h1m1 0h3m1 0h1m1 0h2m4 0h1m4 0h1m1 0h5m1 0h1m6 0h1m1 0h3M5 41.5h3m1 0h3m3 0h2m3 0h1m2 0h3m1 0h3m1 0h6m2 0h1m1 0h5m1 0h2m1 0h1m2 0h1m2 0h1m2 0h1M5 42.5h1m1 0h1m1 0h2m2 0h1m1 0h1m1 0h1m1 0h4m1 0h1m1 0h2m1 0h1m1 0h1m3 0h1m1 0h1m7 0h2m2 0h1m1 0h2m1 0h2m3 0h2M8 43.5h2m1 0h1m2 0h2m1 0h1m1 0h2m4 0h1m1 0h2m1 0h1m3 0h1m1 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h1m1 0h1m4 0h1m1 0h1m2 0h1M7 44.5h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h3m4 0h1m3 0h1m1 0h1m1 0h1m1 0h2m4 0h1m2 0h5m1 0h1m1 0h2m1 0h1m2 0h2M5 45.5h4m2 0h1m3 0h2m1 0h1m3 0h5m1 0h3m1 0h2m2 0h4m1 0h3m3 0h1m6 0h1m2 0h1m3 0h1M7 46.5h1m2 0h1m2 0h1m1 0h1m1 0h1m1 0h3m1 0h1m2 0h3m1 0h2m2 0h1m2 0h2m6 0h3m1 0h1m1 0h1m2 0h2m3 0h1m1 0h1M5 47.5h1m2 0h2m1 0h1m1 0h1m1 0h1m2 0h1m4 0h3m1 0h2m1 0h1m2 0h1m2 0h1m2 0h1m1 0h1m1 0h4m1 0h1m1 0h2m1 0h2m1 0h4m1 0h1M7 48.5h3m5 0h1m5 0h2m6 0h1m1 0h2m3 0h1m1 0h2m1 0h1m5 0h2m1 0h2m6 0h2M5 49.5h2m1 0h4m3 0h1m2 0h2m3 0h4m4 0h1m1 0h1m2 0h1m2 0h2m4 0h1m2 0h1m8 0h1m1 0h1m1 0h1M5 50.5h4m1 0h1m1 0h1m2 0h2m1 0h2m2 0h1m1 0h4m4 0h2m4 0h2m1 0h1m1 0h1m3 0h1m7 0h1m2 0h2m1 0h1M5 51.5h1m1 0h1m2 0h2m3 0h4m1 0h1m1 0h4m2 0h1m2 0h1m1 0h1m3 0h2m1 0h2m1 0h2m2 0h2m2 0h3m3 0h1m2 0h1M5 52.5h5m3 0h2m2 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h1m1 0h2m1 0h2m1 0h3m5 0h1m3 0h1m3 0h1m2 0h1m2 0h1M11 53.5h1m2 0h5m2 0h2m2 0h4m1 0h7m2 0h2m2 0h2m3 0h1m3 0h9M13 54.5h1m2 0h2m4 0h1m1 0h3m4 0h1m3 0h3m3 0h1m2 0h1m1 0h4m2 0h2m3 0h3m1 0h1M5 55.5h7m3 0h2m2 0h1m1 0h1m1 0h1m1 0h4m2 0h1m1 0h1m1 0h1m2 0h4m7 0h5m1 0h1m1 0h2m1 0h1M5 56.5h1m5 0h1m1 0h3m1 0h4m1 0h4m3 0h1m1 0h1m3 0h1m4 0h3m1 0h2m1 0h2m4 0h1m3 0h1m1 0h1M5 57.5h1m1 0h3m1 0h1m1 0h1m1 0h4m2 0h2m1 0h1m1 0h1m2 0h7m1 0h1m1 0h1m2 0h5m1 0h1m1 0h2m1 0h5m2 0h1M5 58.5h1m1 0h3m1 0h1m1 0h1m1 0h1m4 0h1m1 0h1m2 0h2m2 0h2m1 0h1m1 0h2m1 0h2m1 0h1m4 0h3m3 0h1m2 0h1m4 0h1M5 59.5h1m1 0h3m1 0h1m1 0h1m5 0h1m4 0h1m4 0h1m1 0h1m4 0h1m1 0h2m3 0h2m2 0h1m1 0h1m2 0h2m1 0h1m1 0h3M5 60.5h1m5 0h1m3 0h5m3 0h1m1 0h6m4 0h1m5 0h1m1 0h6m3 0h1m2 0h1m3 0h1m1 0h1M5 61.5h7m1 0h4m1 0h1m2 0h2m1 0h2m1 0h2m1 0h1m3 0h10m1 0h1m1 0h1m1 0h6m1 0h1m2 0h1" />
+              </svg>
+            </div>
+            <div class="qr-connect-meta">
+              <div class="qr-connect-title">Save Contact</div>
+              <div class="qr-connect-sub">Add to Phone Contacts</div>
+              <div class="qr-connect-url">coach@leaplimitless.com</div>
+            </div>
+          </div>
+
+          <!-- QR 3: Official Website -->
+          <div class="qr-connect-card">
+            <div class="qr-mini-box">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges">
+                <path fill="#ffffff" d="M0 0h33v33H0z" />
+                <path stroke="#0A1612"
+                  d="M4 4.5h7m1 0h4m2 0h1m3 0h7M4 5.5h1m5 0h1m2 0h3m2 0h1m3 0h1m5 0h1M4 6.5h1m1 0h3m1 0h1m1 0h2m3 0h3m2 0h1m1 0h3m1 0h1M4 7.5h1m1 0h3m1 0h1m2 0h1m2 0h3m1 0h1m1 0h1m1 0h3m1 0h1M4 8.5h1m1 0h3m1 0h1m6 0h2m3 0h1m1 0h3m1 0h1M4 9.5h1m5 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h1m5 0h1M4 10.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M13 11.5h1m2 0h1m1 0h1M4 12.5h1m1 0h1m3 0h2m1 0h2m1 0h1m3 0h1m2 0h1m2 0h1m1 0h1M4 13.5h6m5 0h1m2 0h3m1 0h2m1 0h1m1 0h2M5 14.5h7m3 0h1m2 0h2m2 0h5m1 0h1M7 15.5h1m1 0h1m1 0h2m1 0h2m2 0h1m1 0h2m1 0h3M4 16.5h2m3 0h2m4 0h2m3 0h1m1 0h2m4 0h1M8 17.5h2m2 0h1m3 0h1m1 0h3m1 0h2m3 0h2M4 18.5h2m1 0h2m1 0h1m2 0h2m1 0h1m1 0h2m1 0h2m2 0h2m1 0h1M7 19.5h2m6 0h2m1 0h1m2 0h1m1 0h3M4 20.5h2m1 0h2m1 0h3m1 0h1m1 0h1m1 0h1m1 0h5m2 0h1M12 21.5h2m3 0h1m2 0h1m3 0h1m3 0h1M4 22.5h7m1 0h4m4 0h1m1 0h1m1 0h1m3 0h1M4 23.5h1m5 0h1m3 0h1m1 0h1m2 0h2m3 0h1m2 0h1M4 24.5h1m1 0h3m1 0h1m2 0h1m2 0h1m2 0h6m2 0h1M4 25.5h1m1 0h3m1 0h1m3 0h3m4 0h1m2 0h1m1 0h2M4 26.5h1m1 0h3m1 0h1m1 0h4m2 0h1m4 0h3m1 0h2M4 27.5h1m5 0h1m2 0h4m1 0h1m1 0h1m2 0h2M4 28.5h7m1 0h2m2 0h1m3 0h3m2 0h1m2 0h1" />
+              </svg>
+            </div>
+            <div class="qr-connect-meta">
+              <div class="qr-connect-title">Official Website</div>
+              <div class="qr-connect-sub">Programs &amp; Insights</div>
+              <div class="qr-connect-url">www.leaplimitless.com</div>
+            </div>
+          </div>
+
+          <!-- QR 4: Pro Bono & Nonprofits -->
+          <div class="qr-connect-card">
+            <div class="qr-mini-box">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" shape-rendering="crispEdges">
+                <path fill="#ffffff" d="M0 0h37v37H0z" />
+                <path stroke="#0A1612"
+                  d="M4 4.5h7m1 0h1m1 0h4m3 0h2m3 0h7M4 5.5h1m5 0h1m2 0h2m1 0h1m1 0h1m2 0h1m4 0h1m5 0h1M4 6.5h1m1 0h3m1 0h1m1 0h10m4 0h1m1 0h3m1 0h1M4 7.5h1m1 0h3m1 0h1m4 0h1m1 0h3m1 0h3m2 0h1m1 0h3m1 0h1M4 8.5h1m1 0h3m1 0h1m3 0h1m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1m1 0h3m1 0h1M4 9.5h1m5 0h1m1 0h1m3 0h1m1 0h1m2 0h2m1 0h1m1 0h1m5 0h1M4 10.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M13 11.5h1m2 0h1m1 0h3m1 0h2M4 12.5h1m1 0h1m3 0h2m2 0h1m5 0h1m2 0h1m3 0h1m2 0h1m1 0h1M7 13.5h2m2 0h2m4 0h1m1 0h1m1 0h1m1 0h2m1 0h2m3 0h2M6 14.5h2m1 0h7m1 0h1m1 0h1m1 0h1m1 0h1m3 0h4m1 0h1M4 15.5h1m2 0h1m1 0h1m3 0h1m2 0h1m2 0h2m1 0h2m5 0h1M6 16.5h3m1 0h5m1 0h3m1 0h1m1 0h2m2 0h1m5 0h1M4 17.5h2m1 0h1m3 0h1m5 0h1m1 0h3m1 0h2m1 0h2m3 0h2M9 18.5h6m4 0h2m2 0h1m1 0h1m2 0h1m3 0h1M6 19.5h1m1 0h1m2 0h1m2 0h1m2 0h1m1 0h2m1 0h1m1 0h2M5 20.5h2m2 0h3m1 0h1m1 0h3m2 0h1m2 0h2m1 0h2m4 0h1M6 21.5h4m2 0h2m5 0h2m1 0h3m1 0h2m2 0h3M4 22.5h3m1 0h3m5 0h4m1 0h4m3 0h2m2 0h1M6 23.5h1m2 0h1m3 0h2m1 0h1m1 0h3m3 0h2m1 0h1M4 24.5h5m1 0h3m3 0h3m1 0h1m3 0h6m1 0h1M12 25.5h1m1 0h1m2 0h4m1 0h1m1 0h1m3 0h3m1 0h1M4 26.5h7m1 0h1m1 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h1m1 0h1m3 0h1M4 27.5h1m5 0h1m4 0h1m1 0h1m1 0h1m3 0h2m3 0h1m2 0h2M4 28.5h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1m1 0h2m2 0h7m2 0h1M4 29.5h1m1 0h3m1 0h1m2 0h3m1 0h1m1 0h3m3 0h1m2 0h3m1 0h1M4 30.5h1m1 0h3m1 0h1m1 0h1m5 0h2m4 0h2m2 0h1m2 0h2M4 31.5h1m5 0h1m3 0h5m1 0h1m1 0h3m1 0h1m2 0h1M4 32.5h7m1 0h2m3 0h2m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m2 0h1" />
+              </svg>
+            </div>
+            <div class="qr-connect-meta">
+              <div class="qr-connect-title">Pro Bono &amp; Nonprofits</div>
+              <div class="qr-connect-sub">Community Impact</div>
+              <div class="qr-connect-url">leaplimitless.com/pro-bono</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="profile-footer">
+      <div class="footer-brand">
+        <img src="assets/images/logo.svg?v=2" alt="Leap Limitless Logo">
+        <strong>Leap Limitless Coach</strong>
+        <span>&bull; Personal, Career &amp; Leadership Coaching</span>
+      </div>
+      <div class="footer-cta">
+        Book a Complimentary Discovery Call &rarr; leaplimitless.com/apply.html
+      </div>
+    </footer>
+
+  </article>
+
+  <script>
+    ['leaplimitless_coaching_profile_v1', 'leaplimitless_coaching_profile_v2', 'leaplimitless_coaching_profile_v3', 'leaplimitless_coaching_profile_v4', 'leaplimitless_coaching_profile_v5', 'leaplimitless_coaching_profile_v6'].forEach(k => localStorage.removeItem(k));
+    const STORAGE_KEY = 'leaplimitless_coaching_profile_v7';
+    const sheet = document.getElementById('profileSheet');
+    const defaultHTML = sheet.innerHTML;
+
+    // Load saved edits if present
+    const savedHTML = localStorage.getItem(STORAGE_KEY);
+    if (savedHTML) {
+      sheet.innerHTML = savedHTML;
+    }
+
+    // Save automatically on edit
+    sheet.addEventListener('input', () => {
+      localStorage.setItem(STORAGE_KEY, sheet.innerHTML);
+    });
+
+    function toggleEditable() {
+      const btn = document.getElementById('toggleEditBtn');
+      const isEditable = sheet.getAttribute('contenteditable') === 'true';
+      if (isEditable) {
+        sheet.setAttribute('contenteditable', 'false');
+        btn.classList.remove('active');
+        btn.innerHTML = '✏️ Edit Text Inline';
+      } else {
+        sheet.setAttribute('contenteditable', 'true');
+        btn.classList.add('active');
+        btn.innerHTML = '✅ Done Editing (Auto-Saved)';
+        sheet.focus();
+      }
+    }
+
+    function resetProfile() {
+      if (confirm('Reset all inline text edits back to the clean one-page template?')) {
+        localStorage.removeItem(STORAGE_KEY);
+        sheet.innerHTML = defaultHTML;
+      }
+    }
+  </script>
+</body>
+
+</html>
