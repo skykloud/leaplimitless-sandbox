@@ -24,7 +24,6 @@ yarn-error.log*
 .vscode/
 .idea/
 
-# Local-only admin & profile tools (never promote to public site)
-coaching-profile.html
-business-card.html
+# Local-only admin & draft tools (never promote to public site)
+submissions.html
 *.docx
