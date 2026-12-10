@@ -4,5 +4,55 @@ Disallow: /sandbox/
 Disallow: /organizations.html
 Disallow: /business-card.html
 Disallow: /coaching-profile.html
+Disallow: /assets/logos/
+
+# Explicitly block AI & scraper bots from unlisted private assets
+User-agent: GPTBot
+Disallow: /business-card.html
+Disallow: /coaching-profile.html
+Disallow: /assets/logos/
+Disallow: /sandbox/
+
+User-agent: ChatGPT-User
+Disallow: /business-card.html
+Disallow: /coaching-profile.html
+Disallow: /assets/logos/
+Disallow: /sandbox/
+
+User-agent: ClaudeBot
+Disallow: /business-card.html
+Disallow: /coaching-profile.html
+Disallow: /assets/logos/
+Disallow: /sandbox/
+
+User-agent: anthropic-ai
+Disallow: /business-card.html
+Disallow: /coaching-profile.html
+Disallow: /assets/logos/
+Disallow: /sandbox/
+
+User-agent: CCBot
+Disallow: /business-card.html
+Disallow: /coaching-profile.html
+Disallow: /assets/logos/
+Disallow: /sandbox/
+
+User-agent: PerplexityBot
+Disallow: /business-card.html
+Disallow: /coaching-profile.html
+Disallow: /assets/logos/
+Disallow: /sandbox/
+
+User-agent: Google-Extended
+Disallow: /business-card.html
+Disallow: /coaching-profile.html
+Disallow: /assets/logos/
+Disallow: /sandbox/
+
+User-agent: Bytespider
+Disallow: /business-card.html
+Disallow: /coaching-profile.html
+Disallow: /assets/logos/
+Disallow: /sandbox/
 
 Sitemap: https://leaplimitless.com/sitemap.xml
